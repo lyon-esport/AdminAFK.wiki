@@ -1,6 +1,6 @@
 Welcome to the AdminAFK wiki ! AdminAFK is a plugin (Web-server) for eBot written in PHP.
 
-**This tools use :**
+**This tool uses :**
 
 * [eBot](http://www.esport-tools.net/ebot/)
 * [Bootstrap](https://getbootstrap.com/docs/4.0/getting-started/introduction/)
