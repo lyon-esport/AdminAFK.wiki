@@ -2,10 +2,10 @@ Welcome to the AdminAFK wiki ! AdminAFK is a plugin (Web-server) for eBot writte
 
 **This tools use :**
 
-* eBot
-* Bootstrap
-* DataTables
-* Toornament API
+* [eBot](http://www.esport-tools.net/ebot/)
+* [Bootstrap](https://getbootstrap.com/docs/4.0/getting-started/introduction/)
+* [DataTables](https://datatables.net/)
+* [Toornament API](https://developer.toornament.com/v2/overview/get-started?_locale=en)
 
 # Requirements
 
