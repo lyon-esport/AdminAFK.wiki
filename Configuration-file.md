@@ -1,8 +1,8 @@
 # config/connect_bdd.php
-* `$servername = "127.0.0.1";`       //database IP of eBot **REQUIRED**
+* `$servername = "127.0.0.1";`           //database IP of eBot **REQUIRED**
 * `$dbname = "ebotv3";	`	         //database name of eBot **REQUIRED**
-* `$username = "ebotv3";`            //database username of eBot **REQUIRED**
-* `$password = "ebotv3";`			 //database password of eBot **REQUIRED**
+* `$username = "ebotv3";`                //database username of eBot **REQUIRED**
+* `$password = "ebotv3";`		 //database password of eBot **REQUIRED**
 * `$servername_user = "127.0.0.1";`  //database IP of AdminAFK **REQUIRED**
 * `$dbname_user = "ebotv3";`         //database name of AdminAFK **REQUIRED** 
 * `$username_user = "ebotv3";`       //database user of AdminAFK **REQUIRED**
