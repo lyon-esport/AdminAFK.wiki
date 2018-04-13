@@ -13,7 +13,7 @@ Welcome to the AdminAFK wiki ! AdminAFK is a plugin (Web-server) for eBot writte
 * PHP 5.3 or newer
 * eBot 3.1
 
-See installation guide for a step-by-step install instruction.
+See installation guide for a step-by-step installing.
 
 # Licence
 
