@@ -26,14 +26,14 @@
 * `$default_id_toornament = '1329897942826893312';`                                           //Default id of your toornament
 # file/server.txt
 * Format : <Ip_server>;<Name_server>;<RCON_password>;<GOTV_IP>
-* Example : 
-`172.16.100.101:27015;Server 1;Password1;172.16.100.101:27016`
-`172.16.100.102:27015;Server 2;Password2;172.16.100.102:27016`
-`172.16.100.103:27015;Server 3;Password3;172.16.100.103:27016`
+* Example :   
+`172.16.100.101:27015;Server 1;Password1;172.16.100.101:27016`  
+`172.16.100.102:27015;Server 2;Password2;172.16.100.102:27016`  
+`172.16.100.103:27015;Server 3;Password3;172.16.100.103:27016`  
 # file/team.txt
 * Format : <Name_Team>;<Shorthandle_Team>;<ISO_Flag>;<Website>
 * All ISO code : http://www.tobyscs.com/csgo-custom-team-logos-flags/
-* Example :
-`Name Team 1;Shorthandle Team 1;FR;www.google.com`
-`Name Team 2;Shorthandle Team 2;FR;www.google.fr`
-`Name Team 3;Shorthandle Team 3;DE;www.google.de`
+* Example :   
+`Name Team 1;Shorthandle Team 1;FR;www.google.com`  
+`Name Team 2;Shorthandle Team 2;FR;www.google.fr`  
+`Name Team 3;Shorthandle Team 3;DE;www.google.de`  
