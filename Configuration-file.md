@@ -33,7 +33,7 @@
 # file/team.txt
 * Format : <Name_Team>;<Shorthandle_Team>;<ISO Flag>;<Website>
 * All ISO code : http://www.tobyscs.com/csgo-custom-team-logos-flags/
-* Example : 
+* Example : \n
 `Name Team 1;Shorthandle Team 1;FR;www.google.com`
 `Name Team 2;Shorthandle Team 2;FR;www.google.fr`
 `Name Team 3;Shorthandle Team 3;DE;www.google.de`
