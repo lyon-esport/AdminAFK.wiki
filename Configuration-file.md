@@ -31,7 +31,7 @@
 `172.16.100.102:27015;Server 2;Password2;172.16.100.102:27016`  
 `172.16.100.103:27015;Server 3;Password3;172.16.100.103:27016`  
 # file/team.txt
-* Format : <Name_Team>;<Shorthandle_Team>;<ISO_Flag>;<Website>
+* Format : <Name_Team>;<Shorthandle_Team>;<ISO_Flag>;<Website_URL>
 * All ISO code : http://www.tobyscs.com/csgo-custom-team-logos-flags/
 * Example :   
 `Name Team 1;Shorthandle Team 1;FR;www.google.com`  
