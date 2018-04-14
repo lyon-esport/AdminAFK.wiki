@@ -25,8 +25,8 @@
 * `$client_secret = '2xl9uy9e8lk4k8gw8oow8kwsww8g8kks84cowcgww0sokok440';`                    // Client secret **REQUIRED FOR TOORNAMENT FEATURES ONLY**
 * `$default_id_toornament = '1329897942826893312';`                                           //Default id of your toornament
 # file/server.txt
-Format : <Ip_server>;<Name_server>;<RCON_password>;<GOTV_IP>
-Example : 
-172.16.100.101:27015;Server 1;Password1;172.16.100.101:27016
-172.16.100.102:27015;Server 2;Password2;172.16.100.102:27016
-172.16.100.103:27015;Server 3;Password3;172.16.100.103:27016
+* Format : <Ip_server>;<Name_server>;<RCON_password>;<GOTV_IP>
+* Example : 
+`172.16.100.101:27015;Server 1;Password1;172.16.100.101:27016`
+`172.16.100.102:27015;Server 2;Password2;172.16.100.102:27016`
+`172.16.100.103:27015;Server 3;Password3;172.16.100.103:27016`
