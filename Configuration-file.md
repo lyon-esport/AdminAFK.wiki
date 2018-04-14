@@ -11,7 +11,9 @@
 * `$ip_ebot = "http://192.168.0.33/";`               //URL of web eBot example : http://192.168.0.33/ 
 * `$header_redirect = "http://localhost/adminafk/";` //Path of folder adminafk example : http://localhost/adminafk/ **REQUIRED**
 * `$glyphicon = "images/les.png";`                   //Path of your glyphicon example : images/adminafk_glyph.png
-* `$main_logo = "images/512x512-lyonesport.jpg";`    //Path of your organization logo example : images/512x512-adminafk.jpg (recommended width max = 512)
+* `$main_logo = "images/512x512-lyonesport.jpg";`    //Path of your organization logo example : images/512x512-adminafk.jpg
+* `$sponsorleftlogo = "images/512x512-lyonesport.jpg";` //Path of your sponsor 1 logo example : images/512x512-adminafk.jpg
+* `$sponsorrightlogo = "images/512x512-lyonesport.jpg";` //Path of your sponsor 2 logo example : images/512x512-adminafk.jpg
 # config/match_ebot.php
 * `$rules = "esl5on5";`         //Default name of cfg matchs example : esl5on5
 * `$ebot_pass = "AdminAFK";`	//Default password of match example : AdminAFK
