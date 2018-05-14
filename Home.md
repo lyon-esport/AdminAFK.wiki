@@ -1,4 +1,4 @@
-Welcome to the AdminAFK wiki ! AdminAFK is a plugin (Web-server) for eBot written in PHP.
+AdminAFK will make life better for CS:GO Admins (plugin working with eBot <3)
 
 **This tool uses :**
 
