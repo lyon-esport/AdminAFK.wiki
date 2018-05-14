@@ -9,14 +9,37 @@ Welcome to the AdminAFK wiki ! AdminAFK is a plugin (Web-server) for eBot writte
 
 # Requirements
 
-* Linux, Windows
+* Linux, Windows with a web server
+* eBot 3.1 or newer
 * PHP 5.3 or newer
-* eBot 3.1
+* CURL 7.51 or newer
+* SSL 1.0.2 or newer
+* PDO with the good drivers for your database
 
-See installation guide for a step-by-step installing.
+# Install guide
+
+1. Download –> https://github.com/lyon-esport/AdminAFK
+2. Extract the AdminAFK files
+3. Import the file adminafk.sql on a new database.
+4. Edit config/config.php with the good setting
+
+# Usage guide
+
+* Public content –> http://localhost/adminafk/index.php
+* Admin content –> http://localhost/adminafk/admin.php
+* AdminAFK setting –> http://localhost/adminafk/pages/setting.php
+* You got an example of csv file here : https://github.com/lyon-esport/AdminAFK
 
 # Licence
 
+The code is under CeCILL license.
+
+You can find all details here: http://www.cecill.info/licences/Licence_CeCILL_V2.1-en.html
+
 # Credits
 
-Ludovic '-MoNsTeRRR' Ortega (https://twitter.com/MoNsTeRRR_CSGO)
+Copyright © Lyon e-Sport, 2018
+
+Contributor(s):
+
+Ortega Ludovic - ludovic.ortega@lyon-esport.fr
