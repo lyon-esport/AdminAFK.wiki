@@ -27,7 +27,7 @@ AdminAFK will make life better for CS:GO Admins (plugin working with eBot <3)
 # Usage guide
 
 * Public content –> http://localhost/adminafk/index.php
-* You can embed Public content for your own intranet by adding -> ?embed=1 like : http://localhost/adminafk/pages/view_connect.php?embed=1
+* You can embed Public content for your own intranet by adding "?embed=1" like this : http://localhost/adminafk/pages/view_connect.php?embed=1
 * Admin content –> http://localhost/adminafk/admin.php
 * AdminAFK setting –> http://localhost/adminafk/pages/setting.php
 * You got an example of csv file here : https://github.com/lyon-esport/AdminAFK
