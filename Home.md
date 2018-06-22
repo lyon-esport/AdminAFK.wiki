@@ -5,9 +5,9 @@ AdminAFK will make life better for CS:GO Admins (plugin working with eBot <3)
 * [eBot](http://www.esport-tools.net/ebot/)
 * [Bootstrap](https://getbootstrap.com/docs/4.0/getting-started/introduction/)
 * [DataTables](https://datatables.net/)
-* [Toornament API](https://developer.toornament.com/v2/overview/get-started?_locale=en)
-* [Steam API](https://steamcommunity.com/dev/apikey)
-* [SteamID API](https://steamid.eu/steamidapi/)
+* [Toornament API](https://www.toornament.com/)
+* [Steam API](https://developer.valvesoftware.com/wiki/Steam_Web_API/)
+* [SteamID API](https://steamid.eu/)
 
 # Requirements
 
