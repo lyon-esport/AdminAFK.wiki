@@ -19,6 +19,12 @@ AdminAFK will make life better for CS:GO Admins (plugin working with eBot <3)
 * SSL 1.0.2 or newer
 * PDO with the good drivers for your database
 
+# Get your API key
+
+* [Toornament API](https://developer.toornament.com/v2/overview/get-started?_locale=en)
+* [Steam API](https://steamcommunity.com/dev/apikey)
+* [SteamID API](https://steamid.eu/steamidapi/)
+
 # Install guide
 
 1. Download –> https://github.com/lyon-esport/AdminAFK
