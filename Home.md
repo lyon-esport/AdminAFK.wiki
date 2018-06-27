@@ -33,7 +33,9 @@ AdminAFK will make life better for CS:GO Admins (plugin working with eBot <3)
 4. Edit config/config.php with the good setting
 `
 $SERVERNAME_ADMINAFK = ''; // Database hostname
+
 $PORT_ADMINAFK = '';       // Database port
+
 $DBNAME_ADMINAFK = '';     // Database name
 $USERNAME_ADMINAFK = '';   // Database port
 $PASSWORD_ADMINAFK = '';   // Database password
