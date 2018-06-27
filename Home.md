@@ -34,17 +34,25 @@ AdminAFK will make life better for CS:GO Admins (plugin working with eBot <3)
 `
 $SERVERNAME_ADMINAFK = ''; // Database hostname
 
-$PORT_ADMINAFK = '';       // Database port
+$PORT_ADMINAFK = ' ';       // Database port
 
-$DBNAME_ADMINAFK = '';     // Database name
-$USERNAME_ADMINAFK = '';   // Database port
-$PASSWORD_ADMINAFK = '';   // Database password
-$BASE_URL = '';            // Base URL of AdminAFK for example : http://localhost/adminafk/
-$SERVERNAME_EBOT = '';     // Database hostname
-$PORT_EBOT = '';           // Database port
-$DBNAME_EBOT = '';         // Database name
-$USERNAME_EBOT = '';       // Database port
-$PASSWORD_EBOT = '';       // Database password
+$DBNAME_ADMINAFK = ' ';     // Database name
+
+$USERNAME_ADMINAFK = ' ';   // Database port
+
+$PASSWORD_ADMINAFK = ' ';   // Database password
+
+$BASE_URL = ' ';            // Base URL of AdminAFK for example : http://localhost/adminafk/
+
+$SERVERNAME_EBOT = ' ';     // Database hostname
+
+$PORT_EBOT = ' ';           // Database port
+
+$DBNAME_EBOT = ' ';         // Database name
+
+$USERNAME_EBOT = ' ';       // Database port
+
+$PASSWORD_EBOT = ' ';       // Database password
 `
 
 # Usage guide
