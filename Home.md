@@ -31,8 +31,9 @@ AdminAFK will make life better for CS:GO Admins (plugin working with eBot <3)
 2. Extract the AdminAFK files
 3. Import the file adminafk.sql on a new database.
 4. Edit config/config.php with the good setting
+
 `
-$SERVERNAME_ADMINAFK = ''; // Database hostname
+$SERVERNAME_ADMINAFK = ' '; // Database hostname
 
 $PORT_ADMINAFK = ' ';       // Database port
 
