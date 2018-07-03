@@ -4,7 +4,7 @@
 
 `$DBNAME_ADMINAFK = ' ';     // Database name`
 
-`$USERNAME_ADMINAFK = ' ';   // Database port`
+`$USERNAME_ADMINAFK = ' ';   // Database username`
 
 `$PASSWORD_ADMINAFK = ' ';   // Database password`
 
@@ -16,6 +16,6 @@
 
 `$DBNAME_EBOT = ' ';         // Database name`
 
-`$USERNAME_EBOT = ' ';       // Database port`
+`$USERNAME_EBOT = ' ';       // Database username`
 
 `$PASSWORD_EBOT = ' ';       // Database password`
