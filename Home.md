@@ -14,7 +14,7 @@ AdminAFK will make life better for CS:GO Admins (plugin working with eBot <3)
 * Linux, Windows with a web server
 * MySQL 5.7.19 or newer
 * eBot 3.1 or newer
-* PHP 5.3 or newer
+* 5.29 > PHP < 7.0.24
 * CURL 7.51 or newer
 * SSL 1.0.2 or newer
 * PDO with the good drivers for your database
